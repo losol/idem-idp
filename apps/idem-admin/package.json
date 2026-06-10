@@ -11,9 +11,9 @@
     "start": "next start --port 3210"
   },
   "dependencies": {
-    "@eventuras/fides-auth-next": "workspace:*",
-    "@eventuras/logger": "workspace:^",
-    "@eventuras/ratio-ui": "workspace:*",
+    "@eventuras/fides-auth-next": "^0.2.0",
+    "@eventuras/logger": "^0.8.1",
+    "@eventuras/ratio-ui": "^2.6.0",
     "@eventuras/ratio-ui-next": "workspace:*",
     "@tailwindcss/postcss": "^4.2.2",
     "@xstate/react": "^6.1.0",
@@ -28,8 +28,8 @@
     "xstate": "^5.30.0"
   },
   "devDependencies": {
-    "@eventuras/eslint-config": "workspace:*",
-    "@eventuras/typescript-config": "workspace:*",
+    "@eventuras/eslint-config": "^1.0.3",
+    "@eventuras/typescript-config": "^1.0.0",
     "@types/node": "^24.12.0",
     "@types/react": "^19.2.14",
     "@types/react-dom": "^19.2.3",

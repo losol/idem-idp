@@ -30,11 +30,11 @@
     "typecheck": "tsc -p tsconfig.json --noEmit"
   },
   "dependencies": {
-    "@eventuras/fides-auth": "workspace:*",
-    "@eventuras/logger": "workspace:*",
+    "@eventuras/fides-auth": "^0.8.0",
+    "@eventuras/logger": "^0.8.1",
     "@eventuras/mailer": "workspace:*",
     "@eventuras/notitia-templates": "workspace:*",
-    "@eventuras/ratio-ui": "workspace:*",
+    "@eventuras/ratio-ui": "^2.6.0",
     "@fastify/cookie": "^11.0.2",
     "@fastify/formbody": "^8.0.2",
     "@fastify/helmet": "^13.0.2",
@@ -53,8 +53,8 @@
     "react-router-dom": "^7.14.1"
   },
   "devDependencies": {
-    "@eventuras/eslint-config": "workspace:*",
-    "@eventuras/typescript-config": "workspace:*",
+    "@eventuras/eslint-config": "^1.0.3",
+    "@eventuras/typescript-config": "^1.0.0",
     "@tailwindcss/postcss": "^4.2.2",
     "@types/react": "^19.2.14",
     "@types/react-dom": "^19.2.3",

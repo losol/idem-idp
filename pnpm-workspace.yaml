@@ -1,0 +1,24 @@
+packages:
+  - apps/**
+  - '!**/.next'
+  - '!**/dist'
+  - '!**/node_modules'
+
+# Allow-list of packages whose install scripts may run (pnpm 11).
+allowBuilds:
+  '@parcel/watcher': true
+  '@swc/core': true
+  esbuild: true
+  sharp: true
+  unrs-resolver: true
+
+# Supply-chain protection: do not resolve packages published less than
+# 10 days ago. Mirrors renovate.json so local installs and Renovate
+# apply the same window.
+minimumReleaseAge: 14400
+minimumReleaseAgeStrict: false
+
+peerDependencyRules:
+  ignoreMissing:
+    - '@types/react'
+    - '@types/react-dom'
